@@ -35,6 +35,6 @@ Private-Package: org.eclipse.fennec.rest.tests
 # Without this the configurator ignores OSGI-INF/configurator/ in this bundle.
 Require-Capability: osgi.extender;filter:='(osgi.extender=osgi.configurator)'
 
-Bundle-Version: 1.0.0.SNAPSHOT
+Bundle-Version: ${base-version}.SNAPSHOT
 
 -maven-release: local
